@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helping Hands Foundation | Empowering Communities, Transforming Lives</title>
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Helping Hands Foundation is a non-profit NGO working dedicatedly for child education, food donation, women empowerment, healthcare support, and community development. Join us today as a volunteer or donor.">
+    <meta name="keywords" content="NGO, charity, child education, food donation, women empowerment, community development, healthcare support, Helping Hands Foundation">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- FontAwesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- =========================================
+         HEADER & NAVIGATION BAR
+         ========================================= -->
+    <header class="header-nav" id="headerNav">
+        <div class="nav-container container">
+            <a href="#home" class="logo" id="logo">
+                <i class="fa-solid fa-hand-holding-heart"></i>
+                Helping<span>Hands</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#services" class="nav-link">Programs</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#volunteer" class="nav-link">Volunteer</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#donate" class="btn btn-primary" id="headerDonateBtn">
+                    <i class="fa-solid fa-heart"></i> <span>Donate Now</span>
+                </a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================
+         HERO SECTION
+         ========================================= -->
+    <section class="hero" id="home">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-tag">Empower • Educate • Nourish</span>
+                <h1 class="hero-title">Shaping a Better Tomorrow with <span>Helping Hands</span></h1>
+                <p class="hero-desc">We are a dedicated non-profit organization working relentlessly to bring education to underprivileged children, feed families in need, empower women, and support community healthcare.</p>
+                <div class="hero-btns">
+                    <a href="#donate" class="btn btn-primary">
+                        <i class="fa-solid fa-heart"></i> Support Our Cause
+                    </a>
+                    <a href="#volunteer" class="btn btn-outline">
+                        <i class="fa-solid fa-users"></i> Join as Volunteer
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="hero-img-wrapper">
+                    <!-- High-quality primary image of child education -->
+                    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=600" alt="Volunteers and children smiling together in community center">
+                </div>
+                <div class="hero-badge">
+                    <i class="fa-solid fa-shield-heart"></i>
+                    <div class="hero-badge-txt">
+                        <div class="badge-num">100%</div>
+                        <div class="badge-lbl">Direct Transparency</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         STATS COUNTER SECTION
+         ========================================= -->
+    <section class="stats" id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-num" data-target="15" data-suffix="k+">0</div>
+                    <div class="stat-lbl">Children Educated</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num" data-target="250" data-suffix="k+">0</div>
+                    <div class="stat-lbl">Meals Distributed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num" data-target="5" data-suffix="k+">0</div>
+                    <div class="stat-lbl">Women Empowered</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num" data-target="180" data-suffix="+">0</div>
+                    <div class="stat-lbl">Active Communities</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         ABOUT US section
+         ========================================= -->
+    <section class="about" id="about">
+        <div class="container about-grid">
+            <div class="about-visual">
+                <div class="about-img-box span-2">
+                    <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=800" alt="Volunteers working in village community">
+                </div>
+                <div class="about-img-box">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=400" alt="Happy student child">
+                </div>
+                <div class="about-img-box">
+                    <img src="https://images.unsplash.com/photo-1518391846015-55a9cc003b25?q=80&w=400" alt="Volunteers community food service">
+                </div>
+            </div>
+            
+            <div class="about-content">
+                <span class="about-tag">Who We Are</span>
+                <h2>Creating Sustainable Paths Out of Poverty</h2>
+                <p>Helping Hands Foundation is built on the belief that access to basic resources, education, and equal opportunity is a fundamental right. For over a decade, we have been working directly with marginalized communities to establish grassroot programs that support growth and social parity.</p>
+                
+                <!-- Tabbed Mission/Vision/History Sub-System -->
+                <div class="tabs-container">
+                    <div class="tabs-headers">
+                        <button class="tab-btn active" data-tab="mission">Our Mission</button>
+                        <button class="tab-btn" data-tab="vision">Our Vision</button>
+                        <button class="tab-btn" data-tab="history">Our History</button>
+                    </div>
+                    
+                    <div class="tab-content active" id="mission">
+                        <p>To uplift underserved populations by delivering quality education, nutritious meals, life-skills training, and accessible healthcare to foster self-reliance and dignity.</p>
+                        <ul class="tab-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Quality primary education kits</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Nutritional security programs</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Lifelong vocational training workshops</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tab-content" id="vision">
+                        <p>To build an inclusive world where every child receives education, no individual faces starvation, women hold equal agency, and communities build resilient futures together.</p>
+                        <ul class="tab-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Zero-hunger neighborhoods</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Complete gender financial literacy</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Robust health and hygiene structures</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tab-content" id="history">
+                        <p>Founded in 2015 by a passionate collective of educators and social workers, we began with a single evening school class for 12 street children. Today, we have reached over 250,000 beneficiaries across 8 regions.</p>
+                        <ul class="tab-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Started in 2015 with local evening tutoring</li>
+                            <li><i class="fa-solid fa-circle-check"></i> 2018: Expanded to food distribution kitchen networks</li>
+                            <li><i class="fa-solid fa-circle-check"></i> 2022: Opened 5 dedicated women empowerment hubs</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         SERVICES / PROGRAMS SECTION
+         ========================================= -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Our Programs</span>
+                <h2 class="title">How We Make An Impact</h2>
+                <p class="desc">Explore our core programmatic areas designed to provide structured solutions to systemic community challenges.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Program 1: Child Education (using custom generated image) -->
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img src="assets/images/child_education.png" alt="Happy school children in classroom">
+                        <span class="service-tag">Education</span>
+                    </div>
+                    <div class="service-info">
+                        <h3>Child Education</h3>
+                        <p>Supporting access to quality basic education, text books, student uniforms, and digital literacy classes for underrepresented children.</p>
+                        <div class="progress-container">
+                            <div class="progress-header">
+                                <span>Goal: $50,000</span>
+                                <span>82% Funded</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="width: 82%;"></div>
+                            </div>
+                        </div>
+                        <a href="#donate" class="service-btn">Support Program <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- Program 2: Food Donation (using custom generated image) -->
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img src="assets/images/food_donation.png" alt="Volunteers serving warm food to beneficiaries">
+                        <span class="service-tag">Hunger Relief</span>
+                    </div>
+                    <div class="service-info">
+                        <h3>Food Donation</h3>
+                        <p>Operating daily hot-meal distribution kitchens and distributing dry ration bags to low-income families and homeless individuals.</p>
+                        <div class="progress-container">
+                            <div class="progress-header">
+                                <span>Goal: $30,000</span>
+                                <span>65% Funded</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="width: 65%;"></div>
+                            </div>
+                        </div>
+                        <a href="#donate" class="service-btn">Support Program <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- Program 3: Women Empowerment (using high quality Unsplash) -->
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?q=80&w=600" alt="Women attending business training workshop">
+                        <span class="service-tag">Empowerment</span>
+                    </div>
+                    <div class="service-info">
+                        <h3>Women Empowerment</h3>
+                        <p>Providing vocational training in sewing, crafting, computer applications, and micro-loan counseling to secure financial independence.</p>
+                        <div class="progress-container">
+                            <div class="progress-header">
+                                <span>Goal: $40,000</span>
+                                <span>74% Funded</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="width: 74%;"></div>
+                            </div>
+                        </div>
+                        <a href="#donate" class="service-btn">Support Program <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- Program 4: Healthcare Support -->
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=600" alt="Doctor examining child patients">
+                        <span class="service-tag">Healthcare</span>
+                    </div>
+                    <div class="service-info">
+                        <h3>Healthcare Support</h3>
+                        <p>Organizing free primary healthcare checkup camps, eye screenings, health hygiene workshops, and supplying essential generic medicines.</p>
+                        <div class="progress-container">
+                            <div class="progress-header">
+                                <span>Goal: $25,000</span>
+                                <span>90% Funded</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <a href="#donate" class="service-btn">Support Program <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- Program 5: Community Development -->
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?q=80&w=600" alt="People hand-in-hand unity community development">
+                        <span class="service-tag">Development</span>
+                    </div>
+                    <div class="service-info">
+                        <h3>Community Development</h3>
+                        <p>Building sanitation systems, clean water borewells, environmental tree plantations, and emergency relief distribution during disasters.</p>
+                        <div class="progress-container">
+                            <div class="progress-header">
+                                <span>Goal: $60,000</span>
+                                <span>58% Funded</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="width: 58%;"></div>
+                            </div>
+                        </div>
+                        <a href="#donate" class="service-btn">Support Program <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- Call to action card -->
+                <div class="service-card" style="background-color: var(--color-primary-dark); color: var(--color-text-light); justify-content: center; align-items: center; text-align: center; padding: var(--space-md);">
+                    <i class="fa-solid fa-gift" style="font-size: 3.5rem; color: var(--color-primary-light); margin-bottom: var(--space-sm);"></i>
+                    <h3 style="color: var(--color-text-light); margin-bottom: var(--space-xs);">Want to Start a Specific Program?</h3>
+                    <p style="opacity: 0.85; margin-bottom: var(--space-md);">You can choose to sponsor custom programs, build infrastructure, or donate corporate CSR funds.</p>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         DONATION SECTION (WITH LIVE IMPACT SELECTOR)
+         ========================================= -->
+    <section class="donation" id="donate">
+        <div class="container donation-grid">
+            <div class="donation-text">
+                <h2>Your Support Changes Lives</h2>
+                <p>Every dollar you contribute directly aids our ongoing field campaigns. We practice complete transparent financial allocations so that your hard-earned gifts reach those who need it most.</p>
+                
+                <div class="impact-list">
+                    <div class="impact-item">
+                        <i class="fa-solid fa-bowl-rice"></i>
+                        <div>
+                            <h4>Nutritional Food Security</h4>
+                            <p>Prevent starvation in poverty hotspots with highly nutritious balanced meals.</p>
+                        </div>
+                    </div>
+                    <div class="impact-item">
+                        <i class="fa-solid fa-school"></i>
+                        <div>
+                            <h4>Sponsoring Education Costs</h4>
+                            <p>Give kids books, materials, uniforms, and mentorship to prevent drop-outs.</p>
+                        </div>
+                    </div>
+                    <div class="impact-item">
+                        <i class="fa-solid fa-stethoscope"></i>
+                        <div>
+                            <h4>Urgent Health Interventions</h4>
+                            <p>Fund critical diagnostics, basic dental care, vaccinations, and medication packages.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="donation-box">
+                <h3>Make a Secure Donation</h3>
+                
+                <div class="donation-tabs">
+                    <button class="don-tab active" data-freq="monthly">Monthly</button>
+                    <button class="don-tab" data-freq="once">Give Once</button>
+                </div>
+                
+                <form id="donationForm">
+                    <div class="amount-presets">
+                        <button type="button" class="amount-btn" data-amount="15">$15</button>
+                        <button type="button" class="amount-btn active" data-amount="50">$50</button>
+                        <button type="button" class="amount-btn" data-amount="100">$100</button>
+                        <button type="button" class="amount-btn" data-amount="250">$250</button>
+                    </div>
+                    
+                    <div class="custom-amount-wrapper">
+                        <span>$</span>
+                        <input type="number" id="customAmount" class="custom-amount-input" placeholder="Custom Amount (USD)" min="1">
+                    </div>
+                    
+                    <!-- Dynamic Live Impact display text -->
+                    <div class="impact-desc-banner" id="impactText">
+                        Your monthly donation of $50 will supply school kits and textbooks for 2 students.
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                        <i class="fa-solid fa-heart-pulse"></i> Donate Now
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         GALLERY SECTION
+         ========================================= -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Our Gallery</span>
+                <h2 class="title">Moments of Hope and Impact</h2>
+                <p class="desc">Witness the smiles and transformation stories brought to life through your constant warmth and support.</p>
+            </div>
+            
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All Photos</button>
+                <button class="filter-btn" data-filter="education">Education</button>
+                <button class="filter-btn" data-filter="food">Food Drives</button>
+                <button class="filter-btn" data-filter="healthcare">Healthcare</button>
+                <button class="filter-btn" data-filter="community">Community Support</button>
+                <button class="filter-btn" data-filter="women">Women Empowerment</button>
+            </div>
+            
+            <div class="gallery-grid">
+                <!-- Gallery Item 1 (Education) -->
+                <div class="gallery-item" data-category="education">
+                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=400" alt="Children reading books together in an outdoor school session">
+                    <div class="gallery-overlay">
+                        <h4>Hope in Learning</h4>
+                        <span>Education Program</span>
+                    </div>
+                </div>
+                <!-- Gallery Item 2 (Food Drives) -->
+                <div class="gallery-item" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1599059813005-11265ba4b4ce?auto=format&fit=crop&q=80&w=400" alt="Volunteers serving hot soup and food to local communities">
+                    <div class="gallery-overlay">
+                        <h4>Nourishing Families</h4>
+                        <span>Food Relief</span>
+                    </div>
+                </div>
+                <!-- Gallery Item 3 (Healthcare) -->
+                <div class="gallery-item" data-category="healthcare">
+                    <img src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&q=80&w=400" alt="Doctor conducting basic health assessment for child patient">
+                    <div class="gallery-overlay">
+                        <h4>Medical Camp Clinic</h4>
+                        <span>Healthcare Support</span>
+                    </div>
+                </div>
+                <!-- Gallery Item 4 (Community) -->
+                <div class="gallery-item" data-category="community">
+                    <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&q=80&w=400" alt="Happy neighborhood community gather and play together">
+                    <div class="gallery-overlay">
+                        <h4>Safe Play Spaces</h4>
+                        <span>Community Support</span>
+                    </div>
+                </div>
+                <!-- Gallery Item 5 (Women Empowerment) -->
+                <div class="gallery-item" data-category="women">
+                    <img src="https://images.unsplash.com/photo-1507537297725-24a1c029d3ca?auto=format&fit=crop&q=80&w=400" alt="Underprivileged women attending computer literacy classes in vocational center">
+                    <div class="gallery-overlay">
+                        <h4>Skill Development Hub</h4>
+                        <span>Women Empowerment</span>
+                    </div>
+                </div>
+                <!-- Gallery Item 6 (Education) -->
+                <div class="gallery-item" data-category="education">
+                    <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&q=80&w=400" alt="Stack of books on a school study table showing library resources">
+                    <div class="gallery-overlay">
+                        <h4>Resource Libraries</h4>
+                        <span>Education Program</span>
+                    </div>
+                </div>
+                <!-- Gallery Item 7 (Food Drives) -->
+                <div class="gallery-item" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&q=80&w=400" alt="Packing charity boxes with groceries for distribution to households in need">
+                    <div class="gallery-overlay">
+                        <h4>Charity Ration Packs</h4>
+                        <span>Food Relief</span>
+                    </div>
+                </div>
+                <!-- Gallery Item 8 (Healthcare) -->
+                <div class="gallery-item" data-category="healthcare">
+                    <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&q=80&w=400" alt="Doctor conducting basic health assessment for child patient">
+                    <div class="gallery-overlay">
+                        <h4>Mobile Health Checkups</h4>
+                        <span>Healthcare Support</span>
+                    </div>
+                </div>
+                <!-- Gallery Item 9 (Community Support) -->
+                <div class="gallery-item" data-category="community">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=400" alt="Environmental volunteering project planting new trees in community park">
+                    <div class="gallery-overlay">
+                        <h4>Clean Water Initiatives</h4>
+                        <span>Community Support</span>
+                    </div>
+                </div>
+                <!-- Gallery Item 10 (Women Empowerment) -->
+                <div class="gallery-item" data-category="women">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400" alt="Smiling female teacher or workshop leader at an empowerment seminar">
+                    <div class="gallery-overlay">
+                        <h4>Entrepreneur Workshops</h4>
+                        <span>Women Empowerment</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         VOLUNTEER SECTION
+         ========================================= -->
+    <section class="volunteer" id="volunteer">
+        <div class="container volunteer-grid">
+            <div class="volunteer-visual">
+                <img src="https://images.unsplash.com/photo-1559027615-cd4487df3365?q=80&w=600" alt="Happy volunteer teams holding hands together">
+                <div class="volunteer-card-float">
+                    <p>"Being a volunteer with Helping Hands has been the most fulfilling experience of my life."</p>
+                    <span style="font-size: 0.8rem; font-weight: 700;">- Sarah Connor, Teacher</span>
+                </div>
+            </div>
+            
+            <div class="volunteer-form-box">
+                <h3>Become a Volunteer</h3>
+                <p style="color: var(--color-text-muted); font-size: 0.95rem; margin-bottom: var(--space-md);">No special qualification is required. If you have the passion to make a positive impact, we welcome you.</p>
+                
+                <form id="volunteerForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="volName">Full Name *</label>
+                            <input type="text" id="volName" class="form-control" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="volEmail">Email Address *</label>
+                            <input type="email" id="volEmail" class="form-control" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="volPhone">Phone Number</label>
+                            <input type="tel" id="volPhone" class="form-control" placeholder="Enter phone number">
+                        </div>
+                        <div class="form-group">
+                            <label for="volInterest">Area of Interest *</label>
+                            <select id="volInterest" class="form-control" required>
+                                <option value="Child Education">Child Education</option>
+                                <option value="Food & Hunger Relief">Food & Hunger Relief</option>
+                                <option value="Women Empowerment">Women Empowerment</option>
+                                <option value="Medical Camps Support">Medical Camps Support</option>
+                                <option value="General Volunteering">General Volunteering</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="volMessage">Why do you want to join us?</label>
+                            <textarea id="volMessage" class="form-control" placeholder="Tell us briefly about yourself..."></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="margin-top: 10px;">
+                        <i class="fa-solid fa-paper-plane"></i> Submit Application
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         TESTIMONIALS SECTION
+         ========================================= -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Testimonials</span>
+                <h2 class="title">Voices of Beneficiaries & Donors</h2>
+                <p class="desc">Read how small acts of charity have sparked large waves of hope across the lives of many individuals.</p>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial-track">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p class="testimonial-text">"Before Helping Hands opened their learning center in our slum, my kids spent their days picking garbage. Today, my daughter dreams of becoming a doctor, and she is top of her school class."</p>
+                        <div class="testimonial-user">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=150" alt="Lata Devi" class="test-img">
+                            <div class="test-name">Lata Devi</div>
+                            <div class="test-role">Beneficiary Mother, Community Center</div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p class="testimonial-text">"I started donating monthly $50. Seeing the exact allocation updates of how that money bought tailoring machine sewing setups for women was so inspiring. Excellent transparent system."</p>
+                        <div class="testimonial-user">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150" alt="Michael Peterson" class="test-img">
+                            <div class="test-name">Michael Peterson</div>
+                            <div class="test-role">Monthly Donor, Chicago</div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p class="testimonial-text">"Empowering girls with computer classes changed my career completely. I secured a job as a receptionist in a clinic after finishing the program here. I am so grateful to Helping Hands."</p>
+                        <div class="testimonial-user">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150" alt="Priya Sharma" class="test-img">
+                            <div class="test-name">Priya Sharma</div>
+                            <div class="test-role">Empowerment Program Graduate</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         TEAM MEMBERS SECTION
+         ========================================= -->
+    <section class="team" id="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Our Team</span>
+                <h2 class="title">Leaders Behind the Cause</h2>
+                <p class="desc">Meet our leadership and core project coordinators driven by a shared vision of social justice and equity.</p>
+            </div>
+            
+            <div class="team-grid">
+                <!-- Team 1 -->
+                <div class="team-card">
+                    <div class="team-img-box">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=400" alt="Dr. Robert Carter">
+                        <div class="team-socials">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>Dr. Robert Carter</h4>
+                        <p>Founder & President</p>
+                    </div>
+                </div>
+
+                <!-- Team 2 -->
+                <div class="team-card">
+                    <div class="team-img-box">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=400" alt="Dr. Robert Carter">
+                        <div class="team-socials">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>Elena Rostova</h4>
+                        <p>Executive Director</p>
+                    </div>
+                </div>
+
+                <!-- Team 3 -->
+                <div class="team-card">
+                    <div class="team-img-box">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400" alt="Dr. Robert Carter">
+                        <div class="team-socials">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>David Kalu</h4>
+                        <p>Head of Education Program</p>
+                    </div>
+                </div>
+
+                <!-- Team 4 -->
+                <div class="team-card">
+                    <div class="team-img-box">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=400" alt="Dr. Robert Carter">
+                        <div class="team-socials">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>Siddharth Roy</h4>
+                        <p>Food Drive Operations Chief</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         CONTACT US SECTION
+         ========================================= -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Contact Us</span>
+                <h2 class="title">Get in Touch</h2>
+                <p class="desc">Have questions about donation transparency, volunteering opportunities, or corporate partnerships? Let's connect.</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info-column">
+                    <div class="contact-details-box">
+                        <div class="contact-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <h4>Headquarters Address</h4>
+                                <p>742 Evergreen Terrace, Suite 100, Springfield, OR 97477</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <h4>Phone Contact</h4>
+                                <p>+1 (555) 234-5678 / +1 (555) 876-5432</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <h4>Email Inquiries</h4>
+                                <p>info@helpinghandsngo.org / support@helpinghandsngo.org</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="map-placeholder">
+                        <div class="map-overlay">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <h3>Interactive Map</h3>
+                            <p>Global Headquarters, Springfield Community Hub</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-box">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName">Your Name *</label>
+                            <input type="text" id="contactName" class="form-control" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address *</label>
+                            <input type="email" id="contactEmail" class="form-control" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Subject *</label>
+                            <input type="text" id="contactSubject" class="form-control" placeholder="Topic of inquiry" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMsg">Your Message *</label>
+                            <textarea id="contactMsg" class="form-control" placeholder="Write your query details here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            <i class="fa-solid fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         FOOTER
+         ========================================= -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col footer-about">
+                <h4>Helping Hands</h4>
+                <p>We are a registered 501(c)(3) NGO organization working for the welfare and sustainable growth of impoverished communities globally.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Our Programs</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#volunteer">Volunteer</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col footer-links">
+                <h4>Support Center</h4>
+                <ul>
+                    <li><a href="#donate">Donate Now</a></li>
+                    <li><a href="#contact">Contact Support</a></li>
+                    <li><a href="#">FAQ Guide</a></li>
+                    <li><a href="#">Annual Audited Reports</a></li>
+                    <li><a href="#">Privacy Policies</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Our Newsletter</h4>
+                <p style="font-size: 0.9rem; opacity: 0.8; margin-bottom: 12px;">Get updates on monthly project field outcomes and campaigns.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed to newsletter successfully!'); this.reset();">
+                    <input type="email" class="newsletter-input" placeholder="Your Email Address" required>
+                    <button type="submit" class="newsletter-btn" aria-label="Subscribe Button">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Helping Hands Foundation. All rights reserved. Registered Charity No. 876-543-21A.</p>
+        </div>
+    </footer>
+
+    <!-- =========================================
+         DYNAMIC MODAL OVERLAYS
+         ========================================= -->
+    
+    <!-- 1. Secure Billing Details Modal -->
+    <div class="modal" id="paymentModal">
+        <div class="modal-content">
+            <span class="modal-close"><i class="fa-solid fa-xmark"></i></span>
+            <div class="modal-body">
+                <div class="success-icon" style="background-color: rgba(30, 96, 145, 0.1); color: var(--color-primary);">
+                    <i class="fa-solid fa-credit-card"></i>
+                </div>
+                <h3>Complete Secure Donation</h3>
+                <p>Confirming payment of <strong id="donateAmountDisplay">$50</strong></p>
+                
+                <form id="paymentForm">
+                    <div class="payment-form-grid">
+                        <div class="form-group" style="margin-bottom: 8px;">
+                            <label style="font-size: 0.75rem;">Cardholder Name *</label>
+                            <input type="text" class="form-control" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group" style="margin-bottom: 8px;">
+                            <label style="font-size: 0.75rem;">Card Number *</label>
+                            <div style="position: relative;">
+                                <input type="text" class="form-control" placeholder="xxxx-xxxx-xxxx-xxxx" maxlength="19" required style="padding-left: 35px;">
+                                <i class="fa-solid fa-credit-card" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--color-text-muted);"></i>
+                            </div>
+                        </div>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                            <div class="form-group" style="margin-bottom: 8px;">
+                                <label style="font-size: 0.75rem;">Expiry Date *</label>
+                                <input type="text" class="form-control" placeholder="MM/YY" maxlength="5" required>
+                            </div>
+                            <div class="form-group" style="margin-bottom: 8px;">
+                                <label style="font-size: 0.75rem;">CVV *</label>
+                                <input type="password" class="form-control" placeholder="***" maxlength="3" required>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-secondary" style="width: 100%; margin-top: 15px;">
+                        <i class="fa-solid fa-shield-halved"></i> Authorize & Donate
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Donation Success Toast Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <span class="modal-close"><i class="fa-solid fa-xmark"></i></span>
+            <div class="modal-body">
+                <div class="success-icon">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h3>Donation Successful!</h3>
+                <p id="successMsg">Your payment has been processed successfully. Thank you for support!</p>
+                <button type="button" class="btn btn-primary modal-btn-close" style="width: 100%;">Return to Home</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Form Submit Alert / Success Modal -->
+    <div class="modal" id="alertModal">
+        <div class="modal-content">
+            <span class="modal-close"><i class="fa-solid fa-xmark"></i></span>
+            <div class="modal-body">
+                <div class="success-icon">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h3 id="alertModalTitle">Application Submitted</h3>
+                <p id="alertModalMsg">Thank you for your cooperation.</p>
+                <button type="button" class="btn btn-primary modal-btn-close" style="width: 100%;">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
